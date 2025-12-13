@@ -1,11 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
 
+:root {
+    --clr-primary: #596D48;
+    --clr-background:#f9fafb;
+    --clr-border:#e5e7eb;
+    --cls-focus:skyblue;
+    --cls-error:red;
+    --cls-text-light:white;
 
+    --font-logo:'sekuya',cursive;
+    --font-body:sans-serif;
+}
 /* Reset / Normalize */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 
 section {
     display: flex;
@@ -25,6 +37,8 @@ section {
    position: relative;
 }
 .right {
+    display: flex;
+    flex-direction: column;
    width: 60vw;
    height: 100vh;
 }
@@ -42,7 +56,9 @@ section {
 
 }
 .logo-text {
+    font-family: var(--font-logo);
     font-size: 4rem;
+    
 }
 
 .logo-text,.photo-credit > a ,.photo-credit {
@@ -53,6 +69,86 @@ section {
     bottom: 10px;
     left: 50%;
     transform: translateX(-50%);
+}
+.para {
+    max-width: 55ch;
+    font-family: var(--font-body);
+    font-size: 1.1rem ;
+    font-weight: bold;
+}
+
+.right .header {
+    padding-top: 20vh;
+    padding-inline-start: 35px;
+    width: 58ch;
+    line-break: auto;
+    background:var(--clr-background)
+    height: auto;
+    width: 100%;
     
 
 }
+.right .form {
+    padding-inline-start: 35px;
+    margin-top: 20px;
+    /* box-shadow: 0 4px 10px #dadbdc; */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    background-color: white;
+    margin-bottom: 25px;
+    padding-bottom: 35px;
+}
+form {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    
+    
+}
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 35%;
+    font-size: small;
+}
+
+.form h1 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.form input {
+    padding: 6px;
+    border: 1px solid var(--clr-border);
+    border-radius: 4PX;
+    outline: none;
+}
+input:focus {
+    border-color: var(--cls-focus);
+    box-shadow: 0 5px 5px 0 rgba(135,206,235,0.4);
+}
+input[type="password"]:invalid {
+    border-color: var(--cls-error);
+
+}
+
+input[type="submit"]{
+    display: block;
+    background-color: var(--clr-primary);
+    border-radius: 4px;
+    color: white;
+    padding: 6px 10px;
+    width: 250px;
+    height: 60px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.footer {
+    padding-inline-start: 35px;
+    background: var(--clr-background)
+    height: auto;
+    flex: 1;
+}
+
+
